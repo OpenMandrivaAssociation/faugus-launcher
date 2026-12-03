@@ -1,5 +1,5 @@
 Name:           faugus-launcher
-Version:        2.5.9
+Version:        2.6.1
 Release:        1
 Summary:        Lightweight launcher for Windows games via UMU-Launcher
 Group:          Games
