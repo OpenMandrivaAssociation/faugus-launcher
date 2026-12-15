@@ -1,5 +1,5 @@
 Name:           faugus-launcher
-Version:        2.6.4
+Version:        2.6.5
 Release:        1
 Summary:        Lightweight launcher for Windows games via UMU-Launcher
 Group:          Games
@@ -11,24 +11,22 @@ BuildArch:      noarch
 
 BuildSystem:    meson
 
-BuildRequires:  gettext
-BuildRequires:  gtk-update-icon-cache
-BuildRequires:  meson
-BuildRequires:  pkgconfig(python3)
+BuildRequires: meson
+BuildRequires: ninja
+BuildRequires: gettext
+BuildRequires: gtk-update-icon-cache
+BuildRequires: pkgconfig(python)
 
-#Requires:  python-gobject
-Requires:  python%{pyver}dist(requests)
-#Requires:  python%{pyver}dist(icoextract)
-#Requires:  python%{pyver}dist(pillow)
-#Requires:  python%{pyver}dist(filelock)
-Requires:  python%{pyver}dist(pillow-heif)
-Requires:  python%{pyver}dist(vdf)
-Requires:  python%{pyver}dist(psutil)
-Requires:  typelib(Adw)
-#Requires:  umu-launcher
-#Requires:  imagemagick
-#Requires:  typelib(Gtk) = 4.0
-#Requires:  typelib(AyatanaAppIndicator3)
+Requires: python%{pyver}dist(requests)
+Requires: python%{pyver}dist(pillow)
+Requires: python%{pyver}dist(vdf)
+Requires: python%{pyver}dist(psutil)
+Requires: python%{pyver}dist(icoextract)
+Requires: python-gobject3
+Requires: typelib(Gtk) = 4.0
+Requires: typelib(Adw)
+Requires: typelib(Manette)
+Requires: typelib(WebKit) = 6.0
 
 %description
 A simple and lightweight app for running Windows games using UMU-Launcher
